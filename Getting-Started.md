@@ -1,4 +1,3 @@
-## Getting Started
 The easiest way to get started with Stack is to deploy the bot to Heroku using the button below.
 
 [![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy)
